@@ -14,3 +14,13 @@ Set-2
 Set-3
 > Program to find the dictionary of highest marks
 > Program to find dictionary of marks > 80
+
+Date:18-06-2026
+
+Student Marks Analysis
+> Simulate marks of 100 Students in 5 subjects
+  - Math
+  - Physics
+  - Chemistry
+  - English
+  - Computer Science
